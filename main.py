@@ -6,6 +6,8 @@ emotionally invested by minute four to drive around him.
 """
 import os
 
+# Revised after a local run: twelve minutes and minute four are
+# the two numbers that carry the joke; everything else trimmed.
 TEXT = (
     "I got stuck behind a man parallel-parking a Civic for twelve "
     "minutes; by minute four I was too emotionally invested to drive around him."
